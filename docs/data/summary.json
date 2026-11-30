@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T03:00:14+00:00",
- "as_of": "2026-11-29",
+ "generated_at": "2026-11-30T03:21:38+00:00",
+ "as_of": "2026-11-30",
  "by_state": {
   "NY": {
    "sites": 429,
@@ -18,9 +18,9 @@
    "waterways": 279,
    "statuses": {
     "off_season": 49,
-    "no_data": 241,
-    "open": 33,
-    "exceeded": 5
+    "no_data": 245,
+    "open": 32,
+    "exceeded": 2
    },
    "newest_sample": "2026-10-27"
   },
